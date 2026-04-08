@@ -1,0 +1,66 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+:root {
+  /* Colors */
+  --sys-color-primary: #F16854;        /* Coral */
+  --sys-color-primary-light: #FFECE9;  /* Coral background tint */
+  --sys-color-primary-dark: #D44935;
+  
+  --sys-color-bg: #F9F9F9;
+  --sys-color-surface: #FFFFFF;
+  --sys-color-inverse: #111111;
+  
+  --sys-color-text-strong: #222222;
+  --sys-color-text-body: #555555;
+  --sys-color-text-muted: #888888;
+  --sys-color-text-on-primary: #FFFFFF;
+  
+  --sys-color-border-light: #EEEEEE;
+  --sys-color-border-strong: #CCCCCC;
+  
+  --sys-color-success: #28A745;
+  --sys-color-warning: #FFC107;
+  --sys-color-error: #DC3545;
+
+  /* Typography */
+  --sys-font-family: 'Pretendard', sans-serif;
+  --sys-text-h1: 80px;
+  --sys-text-h2: 48px;
+  --sys-text-h3: 32px;
+  --sys-text-h4: 24px;
+  --sys-text-body: 18px;
+  --sys-text-caption: 14px;
+  --sys-text-code: 16px;
+
+  /* Space */
+  --sys-space-1: 4px;
+  --sys-space-2: 8px;
+  --sys-space-3: 16px;
+  --sys-space-4: 24px;
+  --sys-space-5: 32px;
+  --sys-space-6: 48px;
+  --sys-space-8: 64px;
+
+  /* Radius */
+  --sys-radius-sm: 8px;
+  --sys-radius-md: 12px;
+  --sys-radius-lg: 20px;
+  --sys-radius-full: 9999px;
+  
+  /* Shadow */
+  --sys-shadow-card: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #ECECEC;
+  font-family: var(--sys-font-family);
+  color: var(--sys-color-text-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3, h4, p, ul, li { margin: 0; padding: 0; }
+ul { list-style: none; }
